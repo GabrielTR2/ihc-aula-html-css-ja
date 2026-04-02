@@ -1,0 +1,52 @@
+<html>
+    <head>
+ 
+     <script>
+
+        function onClicarSalvar(){
+
+
+          const inputNome= document.getElementById("input-nome").value;
+          const inputRA = document.getElementById("input-ra"). value;
+
+          const Pcadastro= document.getElementById("texto aluno") 
+        
+
+
+         
+         Pcadastro.innerHTML=inputNome + " : " + inputRA
+        }
+
+
+
+
+
+     </script>
+
+    </head>
+
+  <body>
+
+     <input id ="input-nome" placeholder="Insira seu nome" />
+
+     <br/> 
+    
+    
+     <input id="input-ra" placeholder="Insira seu RA"/>
+
+     <br>
+
+
+     <button onclick="onClicarSalvar()">Salvar cadastro</button>
+
+    <p id="texto aluno" style="color: aqua;"></p>
+
+
+
+
+  </body>
+
+
+
+
+</html>
